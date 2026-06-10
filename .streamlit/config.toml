@@ -1,0 +1,28 @@
+[theme]
+base = "dark"
+primaryColor       = "#F5C518"
+backgroundColor    = "#0A1628"
+secondaryBackgroundColor = "#1A2C4E"
+textColor          = "#E8EDF5"
+borderColor        = "#2A4070"
+baseRadius         = "8px"
+showWidgetBorder   = true
+
+font        = "'Barlow Condensed':https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+headingFont = "'Barlow Condensed':https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap"
+
+baseFontSize    = 15
+headingFontSizes = ["36px", "28px", "22px", "18px", "15px", "13px"]
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+
+greenColor   = "#22C55E"
+redColor     = "#EF4444"
+blueColor    = "#3B82F6"
+grayColor    = "#64748B"
+
+[theme.sidebar]
+backgroundColor          = "#061020"
+secondaryBackgroundColor = "#0F1E38"
+textColor                = "#CBD5E1"
+borderColor              = "#1E3A5F"
+primaryColor             = "#F5C518"
